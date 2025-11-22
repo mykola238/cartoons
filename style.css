@@ -1,0 +1,55 @@
+span{
+    font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 38px;
+leading-trim: NONE;
+line-height: 24px;
+letter-spacing: 0%;
+text-align: center;
+
+}
+
+
+h2{
+    font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 35px;
+leading-trim: NONE;
+line-height: 45.63px;
+letter-spacing: 1px;
+
+}
+
+p{
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 15px;
+    leading-trim: NONE;
+    line-height: 22.08px;
+    letter-spacing: 0%;
+    
+}
+
+a{
+    font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 22.08px;
+letter-spacing: 0%;
+}
+
+body{
+    background: #E7DFD8;
+
+}
+
+section{
+    display: flex;
+    gap: 50px;
+    max-width: 1200px;
+}
